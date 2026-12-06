@@ -1,0 +1,30 @@
+# ความลับและการตั้งค่าเฉพาะเครื่อง
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials*
+
+# ข้อมูลที่ห้ามเข้า repo
+*.dump
+*.bak
+*.sql.gz
+exports/
+real-data/
+*.dbf
+*.mdb
+*.accdb
+
+# ผลจากการรันและเครื่องมือ
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+Thumbs.db

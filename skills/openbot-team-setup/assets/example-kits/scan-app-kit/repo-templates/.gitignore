@@ -1,0 +1,38 @@
+# ความลับและการตั้งค่าเฉพาะเครื่อง
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials*
+
+# ภาพและเอกสารที่ห้ามเข้า repo (ภาพทดสอบที่ตรวจแล้วอยู่ใน eval/golden/ เท่านั้น)
+samples/
+inbox/
+private/
+scans/
+*.heic
+
+# กุญแจลงนามแอป (ระยะ 2)
+*.keystore
+*.jks
+*.mobileprovision
+*.p8
+
+# ข้อมูลเทรนและผลเทรนขนาดใหญ่ (เก็บเฉพาะตัวสร้างและไฟล์โมเดลที่อนุมัติ)
+data/generated/
+ml/runs/
+ml/checkpoints/
+
+# ผลจากการรันและเครื่องมือ
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+Thumbs.db
